@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Security
+
+- **`calamine` bumped to 0.39 past RUSTSEC-2026-0436 and RUSTSEC-2026-0628.** Malformed `.xls`, `.xlsb` and `.ods` files could panic the spreadsheet extractor or make it allocate without bound.
+
 ## [4.10.4] - 2026-09-21
 
 Patch release: CLI acceleration and output-formatting fixes, a dependency refresh, and a TLS advisory bump.
